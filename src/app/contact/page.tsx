@@ -130,7 +130,7 @@ export default function ContactPage() {
           <div className="l">
             <div className="label onNavy">Elsewhere</div>
             <h2>Save my details.</h2>
-            <p>LinkedIn, a contact card for your phone, and my resume.</p>
+            <p>LinkedIn and a contact card for your phone.</p>
           </div>
           <div className="r">
             <a
@@ -142,20 +142,6 @@ export default function ContactPage() {
             </a>
             <a href="/brandon-micci.vcf">
               Contact card <span>vCard</span>
-            </a>
-            <a
-              href="/BrandonMicciResume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Resume <span>PDF</span>
-            </a>
-            <a
-              href="/executive-brief.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Executive brief <span>PDF, one page</span>
             </a>
           </div>
         </div>

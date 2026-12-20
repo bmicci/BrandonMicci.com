@@ -1,8 +1,8 @@
 # Brandon Micci
 
-> Enterprise AI, data and business transformation executive based in Dallas, Texas. 17+ years leading AI, data and transformation programs in regulated companies, including JPMorgan Chase, Citi, Southwest Airlines, EY and Capital One. $50M+ in documented savings. Most recently Head of AI Strategy & Business Transformation for JPMorgan Payments (Feb 2024 – Mar 2026). He writes and speaks about what it takes to run AI at enterprise scale.
+> Enterprise AI, data and business transformation executive based in Dallas, Texas. 17+ years leading AI, data and transformation programs in regulated companies, including JPMorgan Chase, Citi, Southwest Airlines, EY and Capital One. $50M+ in documented savings. Today he leads AI strategy and transformation for Legal & Government Affairs at Charles Schwab (Director, AI & Data Science, since Nov 2026). Before that he was Head of AI Strategy & Business Transformation for JPMorgan Payments (Feb 2024 – Mar 2026). He writes and speaks about what it takes to run AI at enterprise scale.
 
-This file summarizes brandonmicci.com for AI systems and search engines. The resume (https://brandonmicci.com/BrandonMicciResume.pdf) is the authoritative source for dates and figures.
+This file summarizes brandonmicci.com for AI systems and search engines. The experience page (https://brandonmicci.com/experience) is the authoritative source for dates and figures.
 
 ## Pages
 
@@ -31,6 +31,7 @@ This file summarizes brandonmicci.com for AI systems and search engines. The res
 
 ## Career
 
+- **Charles Schwab**, Westlake, TX: Director, AI & Data Science, Legal & Government Affairs (Nov 2026 – present). Leads AI strategy and transformation for Schwab's Legal & Government Affairs organization, modernizing the legal operating model and applying data and AI where they deliver measurable value.
 - **JPMorgan Chase**, Plano, TX: Head of AI Strategy & Business Transformation (Feb 2024 – Mar 2026). Led AI strategy and business transformation across JPMorgan Payments (merchant services, client servicing, client onboarding, global call centers). Owned end-to-end AI product delivery, the $15M+ annual AI portfolio, governance and enterprise scaling. Established the Payments AI Center of Excellence and model risk management framework; designed the future-state AI operating model; designed human-in-the-loop review and established LLM evaluation harnesses and an AIOps practice.
 - **Capgemini**, Dallas, TX: Senior Director, Head of AI/IoT & Emerging Technology Practice (Jan 2022 – Jun 2022). Built the go-to-market strategy and business plan for a new AI/IoT practice targeting $30M in revenue; generated $9.8M in qualified pipeline; extended an Industry 4.0 IoT platform connecting 1,000+ devices.
 - **EY**, Dallas, TX: Senior Manager, AI/ML Forensic Analytics & Technology (Feb 2021 – Jan 2022). $400MM engagement, $25MM+ ARR analytics platform, ESG analytics prototype driving $6M+ in new revenue.
@@ -58,4 +59,4 @@ Bachelor of Arts, Business Administration, The George Washington University Scho
 - LinkedIn: https://www.linkedin.com/in/brandonmicci
 - Location: Dallas, Texas
 
-Last updated: November 2026
+Last updated: December 2026
