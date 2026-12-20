@@ -8,7 +8,7 @@ import BmShell, { BmContact, SITE_NAV } from '@/components/bm/BmShell';
 export const metadata: Metadata = {
   title: 'Experience',
   description:
-    'Brandon Micci’s AI, data and transformation career: JPMorgan Chase, Capgemini, EY, Southwest Airlines, Citi, Capital One, Booz Allen Hamilton and PwC.',
+    'Brandon Micci’s AI, data and transformation career: Charles Schwab, JPMorgan Chase, Capgemini, EY, Southwest Airlines, Citi, Capital One, Booz Allen Hamilton and PwC.',
   keywords: [
     'enterprise AI leadership',
     'AI strategy and business transformation',
@@ -61,6 +61,31 @@ type Employer = {
 };
 
 const CAREER: Employer[] = [
+  {
+    company: 'Charles Schwab',
+    place: 'Westlake, TX',
+    years: '2026–present',
+    tags: [
+      'AI strategy',
+      'Legal operating model',
+      'Transformation',
+      'Governance',
+    ],
+    roles: [
+      {
+        title: 'Director, AI & Data Science (Legal & Government Affairs)',
+        dates: 'Nov 2026 – Present',
+        summary:
+          'Leads AI strategy and transformation for Schwab’s Legal & Government Affairs organization, modernizing the legal operating model and applying data and AI where they deliver measurable value.',
+        points: [
+          'Sets the AI and transformation roadmap for Legal & Government Affairs, aligned with enterprise strategy.',
+          'Designs the future-state legal operating model across people, process, technology, data, and controls.',
+          'Prioritizes AI and process improvement opportunities and builds the business cases that fund them.',
+          'Partners with Legal leadership, Corporate Strategy, and Technology to take AI from concept through security, technology, and model risk review into production.',
+        ],
+      },
+    ],
+  },
   {
     company: 'JPMorgan Chase',
     place: 'Plano, TX',
@@ -310,27 +335,11 @@ export default function ExperiencePage() {
             <p className="lead">
               From analytics centers of excellence and global infrastructure to
               enterprise LLM platforms, across financial services, aviation and
-              consulting. Most recently Head of AI Strategy &amp; Business
-              Transformation for JPMorgan Payments.
+              consulting. Today I lead AI strategy and transformation for Legal
+              &amp; Government Affairs at Charles Schwab, after serving as Head
+              of AI Strategy &amp; Business Transformation for JPMorgan
+              Payments.
             </p>
-            <div className="actions">
-              <a
-                className="dl"
-                href="/BrandonMicciResume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Resume <small>PDF</small>
-              </a>
-              <a
-                className="dl"
-                href="/executive-brief.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Executive brief <small>PDF</small>
-              </a>
-            </div>
           </div>
         </div>
       </section>

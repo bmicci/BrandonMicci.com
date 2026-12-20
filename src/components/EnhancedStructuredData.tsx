@@ -11,7 +11,7 @@ import React from 'react';
 const SITE_URL = 'https://brandonmicci.com';
 const NAME = 'Brandon Micci';
 const DESCRIPTION =
-  'Enterprise AI, data and business transformation executive. 17+ years in regulated companies including JPMorgan Chase, Citi, Southwest Airlines, EY and Capital One, with $50M+ in documented savings.';
+  'Enterprise AI, data and business transformation executive. 17+ years in regulated companies including Charles Schwab, JPMorgan Chase, Citi, Southwest Airlines, EY and Capital One, with $50M+ in documented savings.';
 const IMAGE = `${SITE_URL}/headshot.webp`;
 const EMAIL = 'brandon@brandonmicci.com';
 const LOGO = `${SITE_URL}/android-chrome-512x512.png`;
@@ -73,6 +73,11 @@ function buildJsonLd(pathname: string) {
       addressLocality: 'Dallas',
       addressRegion: 'TX',
       addressCountry: 'US',
+    },
+    jobTitle: 'Director, AI & Data Science',
+    worksFor: {
+      '@type': 'Organization',
+      name: 'Charles Schwab',
     },
     alumniOf: {
       '@type': 'CollegeOrUniversity',

@@ -9,13 +9,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${base}/`,
-      lastModified: '2026-11-01',
+      lastModified: '2026-12-20',
       changeFrequency: 'monthly',
       priority: 1.0,
     },
     {
       url: `${base}/experience`,
-      lastModified: '2026-11-01',
+      lastModified: '2026-12-20',
       changeFrequency: 'monthly',
       priority: 0.8,
     },

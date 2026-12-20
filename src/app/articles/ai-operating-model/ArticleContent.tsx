@@ -341,9 +341,10 @@ export default function ArticleContent() {
           <aside className="post-bio">
             Brandon Micci is a Dallas-based AI strategy and business
             transformation executive with 17+ years across financial services,
-            consulting, and aviation. Most recently he led AI strategy and
-            transformation for a business unit of a Fortune-50 financial
-            institution, where he designed the AI operating model, established
+            consulting, and aviation. He leads AI strategy and transformation
+            for the legal function of a major financial services firm. Before
+            that he led AI strategy and transformation for a business unit of a
+            Fortune-50 financial institution, where he designed the AI operating model, established
             the AI Center of Excellence and model risk framework, and directed
             the platform that scaled an enterprise LLM assistant to 27,000+
             employees. He serves on the board of the DFW CTO Club.{' '}
