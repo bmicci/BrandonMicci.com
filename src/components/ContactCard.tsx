@@ -31,7 +31,7 @@ export default function ContactCard() {
           <b>27,000+</b>employees on an enterprise LLM platform
         </li>
         <li>
-          <b>$50M+</b>documented savings
+          <b>$50M+</b>a year in estimated savings and efficiency gains
         </li>
         <li>
           <b>17+ years</b>in financial services, consulting and aviation

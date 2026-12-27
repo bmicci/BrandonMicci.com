@@ -111,7 +111,8 @@ export default function Home() {
             <div className="fig">
               <div className="n">$50M+</div>
               <div className="d">
-                documented savings across transformation programs
+                a year in estimated savings and efficiency gains, across career
+                programs
               </div>
               <div className="s">2009–2026</div>
             </div>
@@ -243,7 +244,7 @@ export default function Home() {
                   </p>
                 </div>
                 <span className="met">
-                  <b>$22M+</b>annualized savings
+                  <b>$22M+</b>estimated annualized efficiency gains
                 </span>
               </li>
               <li>

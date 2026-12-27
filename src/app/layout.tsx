@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: '%s | Brandon Micci',
   },
   description:
-    'Brandon Micci leads enterprise AI and transformation: 17+ years at Charles Schwab, JPMorgan Chase, Citi, Southwest and EY, with $50M+ in documented savings.',
+    'Brandon Micci leads enterprise AI, data and transformation in regulated companies: 17+ years at Charles Schwab, JPMorgan Chase, Citi, Southwest Airlines and EY.',
   keywords: [
     'Brandon Micci',
     'enterprise AI strategy',
