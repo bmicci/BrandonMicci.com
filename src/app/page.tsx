@@ -111,8 +111,8 @@ export default function Home() {
             <div className="fig">
               <div className="n">$50M+</div>
               <div className="d">
-                a year in estimated savings and efficiency gains, across career
-                programs
+                a year in estimated savings and efficiency gains, across my
+                career
               </div>
               <div className="s">2009–2026</div>
             </div>
