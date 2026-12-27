@@ -233,7 +233,7 @@ export default function ArticleContent() {
             Fortune-50 financial institution, where he designed the AI operating
             model, established the AI Center of Excellence and model risk
             framework, and directed the platform that scaled an enterprise LLM
-            assistant to 27,000+ employees. He serves on the board of the DFW
+            assistant to 27,000+ employees. He serves on the board of the Dallas
             CTO Club. <Link href="/contact">Get in touch</Link>.
           </aside>
           <p className="post-next">

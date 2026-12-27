@@ -45,7 +45,7 @@ AI/ML and LLM strategy; generative AI and RAG; AI governance and ethics; AI port
 
 ## Speaking topics
 
-Enterprise AI strategy and operating models; scaling LLMs in regulated industries; AI governance and Responsible AI; building AI-first organizations. Board member, DFW CTO Club.
+Enterprise AI strategy and operating models; scaling LLMs in regulated industries; AI governance and Responsible AI; building AI-first organizations. Board member, Dallas CTO Club.
 
 ## Education
 

@@ -22,7 +22,9 @@ export default function ContactCard() {
       />
       <h1>Brandon Micci</h1>
       <p className="card-title">
-        Head of AI Strategy &amp; Business Transformation
+        Director, AI &amp; Data Science
+        <br />
+        Charles Schwab
       </p>
       <ul className="card-facts">
         <li>

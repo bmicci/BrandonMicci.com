@@ -79,7 +79,7 @@ export default function Home() {
             />
             <figcaption>
               <span>Dallas, Texas</span>
-              <span>Board member, DFW CTO Club</span>
+              <span>Board member, Dallas CTO Club</span>
             </figcaption>
           </figure>
         </div>
@@ -502,7 +502,7 @@ export default function Home() {
               />
               <div>
                 <b>Brandon Micci</b>
-                <span>Dallas, Texas · Board member, DFW CTO Club</span>
+                <span>Dallas, Texas · Board member, Dallas CTO Club</span>
               </div>
             </div>
           </div>
