@@ -104,7 +104,8 @@ export default function Home() {
             <div className="fig">
               <div className="n">250%</div>
               <div className="d">
-                IoT program ROI within six months; $20M+ saved a year
+                ROI within six months on an IoT pilot, the start of work that
+                later saved $20M+ a year
               </div>
               <div className="s">Southwest Airlines</div>
             </div>
@@ -286,8 +287,8 @@ export default function Home() {
                   <h3>Head of Digital Innovation &amp; IoT</h3>
                   <div className="co">Southwest Airlines</div>
                   <p>
-                    Scaled an IoT pilot to 20 stations and $20M+ in annual
-                    savings across fuel, baggage and de-icing operations.
+                    Scaled an IoT pilot to 20 stations and built the AI, IoT and
+                    SaaS programs that later reached $20M+ in annual savings.
                   </p>
                 </div>
                 <span className="met">
@@ -384,7 +385,7 @@ export default function Home() {
               <div>
                 <div className="idx">03 / 05</div>
                 <div className="n">250%</div>
-                <div className="u">ROI · $20M+ a year</div>
+                <div className="u">ROI in six months</div>
               </div>
               <div>
                 <h3>Airline IoT platform</h3>

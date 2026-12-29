@@ -121,7 +121,7 @@ const CAREER: Employer[] = [
         title: 'Senior Director, Head of AI/IoT & Emerging Technology Practice',
         dates: 'Jan 2022 – Jun 2022',
         summary:
-          'Recruited from EY to build and commercialize a new AI/IoT practice within the Intelligent Industry portfolio. Owned solution development, platform buildout, and go-to-market strategy for Fortune 50 pursuits; the role was eliminated in a mid-2022 practice restructuring after the build phase completed.',
+          'Recruited from EY to build and commercialize a new AI/IoT practice within the Intelligent Industry portfolio. Owned solution development, platform buildout, and go-to-market strategy for Fortune 50 pursuits.',
         points: [
           'Built the practice’s go-to-market strategy and business plan targeting $30M in revenue, defining service offerings, pricing, and positioning across insurance and industrial verticals.',
           'Generated $9.8M in qualified pipeline through solution commercialization and pursuit leadership with matrixed delivery teams.',
@@ -165,7 +165,8 @@ const CAREER: Employer[] = [
         summary:
           'Promoted to a newly created role reporting directly to the CIO. Built and led the Innovation team driving digital transformation with IoT, AI, and edge computing. Managed a $25M technology budget and a cross-functional team of 20+.',
         points: [
-          'Pioneered the IoT Fuel Savings initiative, delivering 250% ROI in 6 months; scaled to 20 stations generating $20M+ in annual savings.',
+          'Pioneered the IoT Fuel Savings initiative, delivering 250% ROI in 6 months and scaling to 20 stations.',
+          'Built and enabled AI, IoT, and SaaS programs that later reached $20M+ in annual savings.',
           'Implemented IoT capabilities across fuel farms, baggage handling systems, and de-icing stations, giving operations real-time visibility.',
           'Developed the multi-year technology roadmap for IoT and digital innovation, aligning emerging technologies with operational needs and CIO priorities.',
         ],

@@ -23,7 +23,7 @@ This file summarizes brandonmicci.com for AI systems and search engines. The exp
 - Enterprise LLM assistant scaled to 27,000+ employees through a multi-repository RAG system across 12+ knowledge sources; 30+ AI/ML use cases deployed into production.
 - Helped win a $400MM, 10-year digital transformation engagement with a Top-5 national health insurer (EY).
 - $25MM+ in annual recurring revenue from an Analytics-as-a-Service platform (EY).
-- 250% ROI in 6 months on an IoT fuel savings pilot at Southwest Airlines, scaled to 20 stations and $20M+ in annual savings.
+- 250% ROI in 6 months on an IoT fuel savings pilot at Southwest Airlines, scaled to 20 stations. The AI, IoT and SaaS programs he built and enabled there later reached $20M+ in annual savings.
 - Weekly Sev1 outages eliminated worldwide and cloud adoption accelerated 200% at Citi.
 - Analytics community of practice scaled past 30,000 users at Capital One; 2,000+ legacy dashboards and reports retired for $8M in annual savings.
 
