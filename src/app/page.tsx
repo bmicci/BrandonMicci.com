@@ -57,29 +57,14 @@ export default function Home() {
             <h1>Making enterprise AI deliver measurable results.</h1>
             <p className="lead">
               Seventeen years leading AI, data and transformation inside
-              regulated companies, from JPMorgan Chase and Citi to Southwest
-              Airlines and EY. I write and speak about what it takes to run AI
-              at enterprise scale.
+              regulated companies. Today I lead AI strategy and transformation
+              for Legal &amp; Government Affairs at Charles Schwab, after senior
+              roles at JPMorgan Chase, Citi, Southwest Airlines and EY. I write
+              and speak about what it takes to run AI at enterprise scale.
             </p>
             <div className="actions">
               <a className="btn" href="#contact">
                 Let’s connect <span className="arrow"></span>
-              </a>
-              <a
-                className="dl"
-                href="/BrandonMicciResume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Resume <small>PDF</small>
-              </a>
-              <a
-                className="dl"
-                href="/executive-brief.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Executive brief <small>PDF</small>
               </a>
             </div>
           </div>
@@ -231,6 +216,21 @@ export default function Home() {
               <i></i>
             </div>
             <ol className="roles">
+              <li className="now">
+                <span className="y">2026–now</span>
+                <div>
+                  <h3>Director, AI &amp; Data Science</h3>
+                  <div className="co">
+                    Charles Schwab · Legal &amp; Government Affairs
+                  </div>
+                  <p>
+                    Leads AI strategy and transformation for Legal &amp;
+                    Government Affairs, modernizing the legal operating model
+                    and applying AI where it delivers measurable value.
+                  </p>
+                </div>
+                <span className="met"></span>
+              </li>
               <li>
                 <span className="y">2024–2026</span>
                 <div>
@@ -320,7 +320,7 @@ export default function Home() {
             </ol>
             <p className="more">
               <a className="link arrow" href="/experience">
-                Full timeline, 11 roles{' '}
+                Full timeline, 12 roles{' '}
               </a>
             </p>
           </div>

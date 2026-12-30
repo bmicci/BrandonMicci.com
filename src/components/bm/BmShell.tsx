@@ -199,20 +199,6 @@ export function BmContact({ intro }: { intro?: string }) {
           >
             linkedin.com/in/brandonmicci <span>LinkedIn</span>
           </a>
-          <a
-            href="/BrandonMicciResume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Resume <span>PDF</span>
-          </a>
-          <a
-            href="/executive-brief.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Executive brief <span>PDF, one page</span>
-          </a>
         </div>
       </div>
     </section>
