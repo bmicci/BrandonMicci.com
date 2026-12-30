@@ -1,6 +1,6 @@
 # Brandon Micci
 
-> Enterprise AI, data and business transformation executive based in Dallas, Texas. 17+ years leading AI, data and transformation programs in regulated companies, including JPMorgan Chase, Citi, Southwest Airlines, EY and Capital One. $50M+ in documented savings. Today he leads AI strategy and transformation for Legal & Government Affairs at Charles Schwab (Director, AI & Data Science, since Nov 2026). Before that he was Head of AI Strategy & Business Transformation for JPMorgan Payments (Feb 2024 – Mar 2026). He writes and speaks about what it takes to run AI at enterprise scale.
+> Enterprise AI, data and business transformation executive based in Dallas, Texas. 17+ years leading AI, data and transformation programs in regulated companies, including Charles Schwab, JPMorgan Chase, Citi, Southwest Airlines, EY and Capital One. Programs worth an estimated $50M+ a year in savings and efficiency gains. Today he leads AI strategy and transformation for Legal & Government Affairs at Charles Schwab (Director, AI & Data Science, since Nov 2026). Before that he was Head of AI Strategy & Business Transformation for JPMorgan Payments (Feb 2024 – Mar 2026). He writes and speaks about what it takes to run AI at enterprise scale.
 
 This file summarizes brandonmicci.com for AI systems and search engines. The experience page (https://brandonmicci.com/experience) is the authoritative source for dates and figures.
 
@@ -11,8 +11,6 @@ This file summarizes brandonmicci.com for AI systems and search engines. The exp
 - [Case studies](https://brandonmicci.com/case-studies): Eight programs in depth, each with the challenge, the approach and the results.
 - [Writing](https://brandonmicci.com/articles): Articles on AI operating models, governance and delivery.
 - [Contact](https://brandonmicci.com/contact): Speaking, podcasts and panels; conversations with other leaders; writing collaboration.
-- [Resume (PDF)](https://brandonmicci.com/BrandonMicciResume.pdf)
-- [Executive brief (PDF, one page)](https://brandonmicci.com/executive-brief.pdf)
 
 ## Articles
 
@@ -21,18 +19,18 @@ This file summarizes brandonmicci.com for AI systems and search engines. The exp
 
 ## Selected results
 
-- $22M+ in annualized savings through AI-led transformation at JPMorgan Payments, cutting handle time ~40% in the highest-volume servicing workflow.
+- An estimated $22M+ in annualized efficiency gains from the generative AI program at JPMorgan Payments, which automated servicing workflows, routed inquiries and sped up knowledge search.
 - Enterprise LLM assistant scaled to 27,000+ employees through a multi-repository RAG system across 12+ knowledge sources; 30+ AI/ML use cases deployed into production.
 - Helped win a $400MM, 10-year digital transformation engagement with a Top-5 national health insurer (EY).
 - $25MM+ in annual recurring revenue from an Analytics-as-a-Service platform (EY).
-- 250% ROI in 6 months on an IoT fuel savings pilot at Southwest Airlines, scaled to 20 stations and $20M+ in annual savings.
+- 250% ROI in 6 months on an IoT fuel savings pilot at Southwest Airlines, scaled to 20 stations. The AI, IoT and SaaS programs he built and enabled there later reached $20M+ in annual savings.
 - Weekly Sev1 outages eliminated worldwide and cloud adoption accelerated 200% at Citi.
 - Analytics community of practice scaled past 30,000 users at Capital One; 2,000+ legacy dashboards and reports retired for $8M in annual savings.
 
 ## Career
 
 - **Charles Schwab**, Westlake, TX: Director, AI & Data Science, Legal & Government Affairs (Nov 2026 – present). Leads AI strategy and transformation for Schwab's Legal & Government Affairs organization, modernizing the legal operating model and applying data and AI where they deliver measurable value.
-- **JPMorgan Chase**, Plano, TX: Head of AI Strategy & Business Transformation (Feb 2024 – Mar 2026). Led AI strategy and business transformation across JPMorgan Payments (merchant services, client servicing, client onboarding, global call centers). Owned end-to-end AI product delivery, the $15M+ annual AI portfolio, governance and enterprise scaling. Established the Payments AI Center of Excellence and model risk management framework; designed the future-state AI operating model; designed human-in-the-loop review and established LLM evaluation harnesses and an AIOps practice.
+- **JPMorgan Chase**, Plano, TX: Head of AI Strategy & Business Transformation (Feb 2024 – Mar 2026). Led AI strategy and business transformation across JPMorgan Payments (merchant services, client servicing, client onboarding, global call centers). Led end-to-end AI product delivery, the $15M+ annual AI portfolio, governance and enterprise scaling. Established the Payments AI Center of Excellence and model risk management framework; designed the future-state AI operating model; designed human-in-the-loop review and established LLM evaluation harnesses and an AIOps practice.
 - **Capgemini**, Dallas, TX: Senior Director, Head of AI/IoT & Emerging Technology Practice (Jan 2022 – Jun 2022). Built the go-to-market strategy and business plan for a new AI/IoT practice targeting $30M in revenue; generated $9.8M in qualified pipeline; extended an Industry 4.0 IoT platform connecting 1,000+ devices.
 - **EY**, Dallas, TX: Senior Manager, AI/ML Forensic Analytics & Technology (Feb 2021 – Jan 2022). $400MM engagement, $25MM+ ARR analytics platform, ESG analytics prototype driving $6M+ in new revenue.
 - **Southwest Airlines**, Dallas, TX: Head of Digital Innovation & IoT (Aug 2019 – Dec 2020), reporting to the CIO with a $25M technology budget and a team of 20+; Manager, Data Enablement & Analytics COE (Feb 2019 – Aug 2019), 40% adoption increase in Tableau and Alteryx across 2,500+ users.
@@ -43,11 +41,11 @@ This file summarizes brandonmicci.com for AI systems and search engines. The exp
 
 ## Core competencies
 
-AI/ML and LLM strategy; generative AI and RAG; AI governance and ethics; AI portfolio ownership ($15M+); operating model design; Center of Excellence; digital transformation; business transformation; data strategy and analytics; C-suite advisory; change management; team building (50+ FTEs).
+AI/ML and LLM strategy; generative AI and RAG; AI governance and ethics; AI portfolio leadership ($15M+); operating model design; Center of Excellence; digital transformation; business transformation; data strategy and analytics; C-suite advisory; change management; matrixed team leadership.
 
 ## Speaking topics
 
-Enterprise AI strategy and operating models; scaling LLMs in regulated industries; AI governance and Responsible AI; building AI-first organizations. Board member, DFW CTO Club.
+Enterprise AI strategy and operating models; scaling LLMs in regulated industries; AI governance and Responsible AI; building AI-first organizations. Board member, Dallas CTO Club.
 
 ## Education
 

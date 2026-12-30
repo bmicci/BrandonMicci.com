@@ -79,7 +79,7 @@ export default function Home() {
             />
             <figcaption>
               <span>Dallas, Texas</span>
-              <span>Board member, DFW CTO Club</span>
+              <span>Board member, Dallas CTO Club</span>
             </figcaption>
           </figure>
         </div>
@@ -104,14 +104,16 @@ export default function Home() {
             <div className="fig">
               <div className="n">250%</div>
               <div className="d">
-                IoT program ROI within six months; $20M+ saved a year
+                ROI within six months on an IoT pilot, the start of work that
+                later saved $20M+ a year
               </div>
               <div className="s">Southwest Airlines</div>
             </div>
             <div className="fig">
               <div className="n">$50M+</div>
               <div className="d">
-                documented savings across transformation programs
+                a year in estimated savings and efficiency gains, across my
+                career
               </div>
               <div className="s">2009–2026</div>
             </div>
@@ -243,7 +245,7 @@ export default function Home() {
                   </p>
                 </div>
                 <span className="met">
-                  <b>$22M+</b>annualized savings
+                  <b>$22M+</b>estimated annualized efficiency gains
                 </span>
               </li>
               <li>
@@ -285,8 +287,8 @@ export default function Home() {
                   <h3>Head of Digital Innovation &amp; IoT</h3>
                   <div className="co">Southwest Airlines</div>
                   <p>
-                    Scaled an IoT pilot to 20 stations and $20M+ in annual
-                    savings across fuel, baggage and de-icing operations.
+                    Scaled an IoT pilot to 20 stations and built the AI, IoT and
+                    SaaS programs that later reached $20M+ in annual savings.
                   </p>
                 </div>
                 <span className="met">
@@ -383,7 +385,7 @@ export default function Home() {
               <div>
                 <div className="idx">03 / 05</div>
                 <div className="n">250%</div>
-                <div className="u">ROI · $20M+ a year</div>
+                <div className="u">ROI in six months</div>
               </div>
               <div>
                 <h3>Airline IoT platform</h3>
@@ -502,7 +504,7 @@ export default function Home() {
               />
               <div>
                 <b>Brandon Micci</b>
-                <span>Dallas, Texas · Board member, DFW CTO Club</span>
+                <span>Dallas, Texas · Board member, Dallas CTO Club</span>
               </div>
             </div>
           </div>

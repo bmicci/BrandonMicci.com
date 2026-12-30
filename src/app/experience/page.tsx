@@ -90,16 +90,16 @@ const CAREER: Employer[] = [
     company: 'JPMorgan Chase',
     place: 'Plano, TX',
     years: '2024–2026',
-    metric: { n: '$22M+', d: 'annualized savings' },
+    metric: { n: '$22M+', d: 'estimated annualized efficiency gains' },
     tags: ['AI strategy', 'LLM / RAG', 'Responsible AI', 'Operating model'],
     roles: [
       {
         title: 'Head of AI Strategy & Business Transformation',
         dates: 'Feb 2024 – Mar 2026',
         summary:
-          'Led AI strategy and business transformation across JPMorgan Payments, spanning merchant services, client servicing, client onboarding, and global call centers. Owned end-to-end AI product delivery, the $15M+ annual AI portfolio, governance, and enterprise scaling.',
+          'Led AI strategy and business transformation across JPMorgan Payments, spanning merchant services, client servicing, client onboarding, and global call centers. Led end-to-end AI product delivery, the $15M+ annual AI portfolio, governance, and enterprise scaling.',
         points: [
-          'Delivered $22M+ in annualized savings through LLM-powered workflow automation, intelligent routing, and accelerated knowledge retrieval, cutting handle time ~40% in the highest-volume servicing workflow.',
+          'Led a generative AI program that automated servicing workflows, routed inquiries, and sped up knowledge search, for an estimated $22M+ in annualized efficiency gains.',
           'Directed the reusable AI platform strategy spanning shared APIs, services, agent patterns, evaluation harnesses, and prompt playbooks, scaling the enterprise LLM Assistant to 27,000+ employees through a multi-repository RAG system across 12+ knowledge sources.',
           'Deployed 30+ AI/ML use cases into production spanning LLM/RAG assistants, call transcription and sentiment analysis, automated analytics, and end-to-end workflow automation.',
           'Established the Payments AI Center of Excellence and model risk management framework, ensuring regulatory compliance across 30+ AI/ML use cases; presented the multi-year transformation roadmap to the Executive Committee and senior stakeholders.',
@@ -121,7 +121,7 @@ const CAREER: Employer[] = [
         title: 'Senior Director, Head of AI/IoT & Emerging Technology Practice',
         dates: 'Jan 2022 – Jun 2022',
         summary:
-          'Recruited from EY to build and commercialize a new AI/IoT practice within the Intelligent Industry portfolio. Owned solution development, platform buildout, and go-to-market strategy for Fortune 50 pursuits; the role was eliminated in a mid-2022 practice restructuring after the build phase completed.',
+          'Recruited from EY to build and commercialize a new AI/IoT practice within the Intelligent Industry portfolio. Owned solution development, platform buildout, and go-to-market strategy for Fortune 50 pursuits.',
         points: [
           'Built the practice’s go-to-market strategy and business plan targeting $30M in revenue, defining service offerings, pricing, and positioning across insurance and industrial verticals.',
           'Generated $9.8M in qualified pipeline through solution commercialization and pursuit leadership with matrixed delivery teams.',
@@ -165,7 +165,8 @@ const CAREER: Employer[] = [
         summary:
           'Promoted to a newly created role reporting directly to the CIO. Built and led the Innovation team driving digital transformation with IoT, AI, and edge computing. Managed a $25M technology budget and a cross-functional team of 20+.',
         points: [
-          'Pioneered the IoT Fuel Savings initiative, delivering 250% ROI in 6 months; scaled to 20 stations generating $20M+ in annual savings.',
+          'Pioneered the IoT Fuel Savings initiative, delivering 250% ROI in 6 months and scaling to 20 stations.',
+          'Built and enabled AI, IoT, and SaaS programs that later reached $20M+ in annual savings.',
           'Implemented IoT capabilities across fuel farms, baggage handling systems, and de-icing stations, giving operations real-time visibility.',
           'Developed the multi-year technology roadmap for IoT and digital innovation, aligning emerging technologies with operational needs and CIO priorities.',
         ],
@@ -278,7 +279,7 @@ const COMPETENCIES = [
   'AI/ML & LLM strategy',
   'Generative AI & RAG',
   'AI governance & ethics',
-  'AI portfolio ownership ($15M+)',
+  'AI portfolio leadership ($15M+)',
   'Operating model design',
   'Center of Excellence',
   'Digital transformation',
@@ -286,7 +287,7 @@ const COMPETENCIES = [
   'Data strategy & analytics',
   'C-suite advisory',
   'Change management',
-  'Team building (50+ FTEs)',
+  'Matrixed team leadership',
 ];
 
 const QUOTES = [
@@ -349,7 +350,7 @@ export default function ExperiencePage() {
           <div className="row">
             <div className="fig">
               <div className="n">$15M+</div>
-              <div className="d">Annual AI portfolio owned</div>
+              <div className="d">Annual AI portfolio led</div>
               <div className="s">JPMorgan Chase</div>
             </div>
             <div className="fig">

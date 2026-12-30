@@ -81,7 +81,7 @@ const CASES: Case[] = [
     where: 'Southwest Airlines · 2019–2020',
     metrics: [
       { n: '250%', d: 'ROI in six months' },
-      { n: '$20M+', d: 'annual savings' },
+      { n: '$20M+', d: 'later annual savings' },
     ],
     challenge:
       'Fuel management, baggage handling and de-icing ran with little real-time visibility, and all three drive on-time performance and cost.',
@@ -89,7 +89,7 @@ const CASES: Case[] = [
       'Pioneered the IoT Fuel Savings initiative, then extended IoT, edge computing and AI analytics across fuel farms, baggage handling systems and de-icing stations, bringing separate data streams into one view for operations teams.',
     results: [
       'Delivered 250% ROI in 6 months on the fuel savings pilot.',
-      'Scaled to 20 stations generating $20M+ in annual savings.',
+      'Scaled to 20 stations. The AI, IoT and SaaS programs built and enabled in this role later reached $20M+ in annual savings.',
       'Gave operations real-time visibility across fuel, baggage and de-icing.',
     ],
     tech: ['IoT', 'AWS', 'Edge computing', 'AI analytics'],

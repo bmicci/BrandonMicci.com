@@ -22,14 +22,16 @@ export default function ContactCard() {
       />
       <h1>Brandon Micci</h1>
       <p className="card-title">
-        Head of AI Strategy &amp; Business Transformation
+        Director, AI &amp; Data Science
+        <br />
+        Charles Schwab
       </p>
       <ul className="card-facts">
         <li>
           <b>27,000+</b>employees on an enterprise LLM platform
         </li>
         <li>
-          <b>$50M+</b>documented savings
+          <b>$50M+</b>a year in estimated savings and efficiency gains
         </li>
         <li>
           <b>17+ years</b>in financial services, consulting and aviation

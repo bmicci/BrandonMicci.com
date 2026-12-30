@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Connect with Brandon Micci',
     description:
-      'Enterprise AI & Digital Transformation Executive. 27K+ LLM users deployed, $50M+ documented savings.',
+      'Enterprise AI & Digital Transformation Executive. 27K+ LLM users deployed, an estimated $50M+ a year in savings and efficiency gains.',
     url: 'https://brandonmicci.com/contactcard',
     type: 'profile',
     images: [
