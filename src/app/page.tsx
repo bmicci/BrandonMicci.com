@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import BmShell, { BmContact, HOME_NAV } from '@/components/bm/BmShell';
 
 // h: display height in px, tuned per mark so wide wordmarks and compact
@@ -665,9 +666,9 @@ export default function Home() {
               <span>Guest lecture</span>
             </div>
             <p className="more">
-              <a className="btn" href="#contact">
+              <Link className="btn" href="/contact#contact">
                 Invite me to speak <span className="arrow"></span>
-              </a>
+              </Link>
             </p>
           </div>
         </div>
