@@ -59,7 +59,7 @@ export function proxy(req: NextRequest) {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com",
     "font-src 'self' data:",
-    "connect-src 'self' https://vercel.live https://*.vercel-insights.com https://*.vercel-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://analytics.google.com https://stats.g.doubleclick.net https://vitals.vercel-insights.com",
+    "connect-src 'self' https://vercel.live https://*.vercel-insights.com https://*.vercel-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.google.com https://stats.g.doubleclick.net https://vitals.vercel-insights.com",
     "object-src 'none'",
     "frame-ancestors 'none'",
     "base-uri 'self'",
