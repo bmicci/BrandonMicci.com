@@ -47,30 +47,34 @@ export function proxy(req: NextRequest) {
   requestHeaders.set('x-csp-nonce', nonce);
   requestHeaders.set('x-pathname', req.nextUrl.pathname);
 
-  const res = NextResponse.next({ request: { headers: requestHeaders } });
-
   // Strict CSP with nonce — allows:
   // - our own scripts ('self') that carry the matching nonce
   // - Vercel Insights & Analytics
   // - Google Analytics endpoints
   // Note: style-src 'unsafe-inline' required for Next.js styled-jsx and Tailwind
   // This is Low risk (styles can't execute code) vs. script-src which is nonce-protected
-  res.headers.set(
-    'Content-Security-Policy',
-    [
-      "default-src 'self'",
-      `script-src 'self' 'nonce-${nonce}'${process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : ''} https://vercel.live https://*.vercel-insights.com https://*.vercel-analytics.com https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com`,
-      "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data:",
-      "font-src 'self' data:",
-      "connect-src 'self' https://vercel.live https://*.vercel-insights.com https://*.vercel-analytics.com https://www.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://vitals.vercel-insights.com",
-      "object-src 'none'",
-      "frame-ancestors 'none'",
-      "base-uri 'self'",
-      "form-action 'self'",
-      'upgrade-insecure-requests',
-    ].join('; ')
-  );
+  const csp = [
+    "default-src 'self'",
+    `script-src 'self' 'nonce-${nonce}'${process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : ''} https://vercel.live https://*.vercel-insights.com https://*.vercel-analytics.com https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com`,
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com",
+    "font-src 'self' data:",
+    "connect-src 'self' https://vercel.live https://*.vercel-insights.com https://*.vercel-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://analytics.google.com https://stats.g.doubleclick.net https://vitals.vercel-insights.com",
+    "object-src 'none'",
+    "frame-ancestors 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+    'upgrade-insecure-requests',
+  ].join('; ');
+
+  // Next.js reads the nonce from the CSP on the *request* and puts it on its own
+  // inline scripts. Without this the browser blocks them in production and the
+  // page never becomes interactive. `next start` copies response headers onto
+  // the request, so leaving this out only fails once deployed.
+  requestHeaders.set('Content-Security-Policy', csp);
+
+  const res = NextResponse.next({ request: { headers: requestHeaders } });
+  res.headers.set('Content-Security-Policy', csp);
 
   // Strict HTTPS transport (HSTS)
   res.headers.set(
